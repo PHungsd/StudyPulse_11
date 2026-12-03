@@ -1,0 +1,6 @@
+{
+  "name": "StudyPulse 11",
+  "description": "Fast, offline-first Year 11 study app for notes, flashcards, self-quizzes, homework reminders, and focus sessions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
